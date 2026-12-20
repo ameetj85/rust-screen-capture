@@ -3,6 +3,7 @@ name = "screen-capture"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
+license = "MIT"
 
 [dependencies]
 png = "0.18.1"
